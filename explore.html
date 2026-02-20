@@ -1,128 +1,169 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Explore Taniti</title>
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore Taniti</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo"><a href="index.html">Taniti Island</a></div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="explore.html" class="active">Explore</a>
+        <a href="dining.html">Dining</a>
+        <a href="lodging.html">Lodging</a>
+        <a href="visit.html">Travel Tips & FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
 
-<header class="navbar">
-  <div class="logo"><a href="index.html">Taniti Island</a></div>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="explore.html" class="active">Explore</a>
-    <a href="dining.html">Dining</a>
-    <a href="lodging.html">Lodging</a>
-    <a href="visit.html">Travel Tips & FAQ</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-</header>
+    <!-- HERO -->
+    <section
+      class="page-hero"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1501785888041-af3ef285b470&quot;);
+      "
+    >
+      <div class="page-hero-overlay">
+        <h1>Explore Taniti</h1>
+      </div>
+    </section>
 
-<!-- HERO -->
-<section class="page-hero"
-  style="background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470');">
-  <div class="page-hero-overlay">
-    <h1>Explore Taniti</h1>
-  </div>
-</section>
+    <section class="container explore-section">
+      <div class="explore-layout">
+        <!-- FILTERS -->
+        <aside class="filters">
+          <h3>Filter Activities</h3>
 
-<section class="container explore-section">
+          <label>
+            <input type="checkbox" value="family" class="filter-checkbox" />
+            Family-Friendly
+          </label>
 
-  <div class="explore-layout">
+          <label>
+            <input type="checkbox" value="beach" class="filter-checkbox" />
+            Beach
+          </label>
 
-    <!-- FILTERS -->
-    <aside class="filters">
-      <h3>Filter Activities</h3>
+          <label>
+            <input type="checkbox" value="adventure" class="filter-checkbox" />
+            Adventure
+          </label>
 
-      <label>
-        <input type="checkbox" value="family" class="filter-checkbox">
-        Family-Friendly
-      </label>
+          <label>
+            <input type="checkbox" value="culture" class="filter-checkbox" />
+            Culture
+          </label>
 
-      <label>
-        <input type="checkbox" value="beach" class="filter-checkbox">
-        Beach
-      </label>
+          <button
+            id="clearFilters"
+            class="btn-secondary"
+            style="margin-top: 1rem"
+          >
+            Clear Filters
+          </button>
+        </aside>
 
-      <label>
-        <input type="checkbox" value="adventure" class="filter-checkbox">
-        Adventure
-      </label>
+        <!-- ACTIVITY GRID -->
+        <main class="activity-grid">
+          <div class="activity-card" data-category="beach family">
+            <img
+              src="assets/beachSwimming.jpg"
+              alt="Beach swimming"
+              class="card-image"
+            />
+            <h3>Beach Swimming</h3>
+            <p>Relax along white sandy beaches at Yellow Leaf Bay.</p>
+          </div>
 
-      <label>
-        <input type="checkbox" value="culture" class="filter-checkbox">
-        Culture
-      </label>
+          <div class="activity-card" data-category="adventure">
+            <img
+              src="assets/volcano.jpg"
+              alt="Volcano hike"
+              class="card-image"
+            />
+            <h3>Volcano Hike</h3>
+            <p>Guided hikes to Taniti’s active volcano.</p>
+          </div>
 
-      <button id="clearFilters" class="btn-secondary" style="margin-top:1rem;">
-        Clear Filters
-      </button>
-    </aside>
+          <div class="activity-card" data-category="adventure family">
+            <img
+              src="assets/zipline.jpg"
+              alt="Rainforest zipline"
+              class="card-image"
+            />
+            <h3>Rainforest Zipline</h3>
+            <p>Soar above lush rainforest canopy.</p>
+          </div>
 
-    <!-- ACTIVITY GRID -->
-    <main class="activity-grid">
+          <div class="activity-card" data-category="culture family">
+            <img src="assets/museum.jpg" alt="Museum" class="card-image" />
+            <h3>History Museum</h3>
+            <p>Discover Taniti’s rich island heritage.</p>
+          </div>
 
-      <div class="activity-card" data-category="beach family">
-        <img src="assets/beachSwimming.jpg"
-             alt="Beach swimming"
-             class="card-image">
-        <h3>Beach Swimming</h3>
-        <p>Relax along white sandy beaches at Yellow Leaf Bay.</p>
+          <div class="activity-card" data-category="adventure">
+            <img
+              src="assets/fishing.jpg"
+              alt="Fishing tour"
+              class="card-image"
+            />
+            <h3>Fishing Tours</h3>
+            <p>Chartered fishing excursions along the coast.</p>
+          </div>
+
+          <div class="activity-card" data-category="adventure">
+            <img
+              src="assets/helicopter.jpg"
+              alt="Helicopter ride"
+              class="card-image"
+            />
+            <h3>Helicopter Rides</h3>
+            <p>Aerial views of Taniti’s coastline and mountains.</p>
+          </div>
+        </main>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="explore.html">Activities</a>
+          <a href="dining.html">Dining</a>
+          <a href="lodging.html">Lodging</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Plan Your Visit</h4>
+          <a href="visit.html">Travel Tips & FAQ</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Information</h4>
+          <a href="#">Accessibility</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Emergency Contacts</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Taniti Tourism</h4>
+          <p>
+            Promoting safe, family-friendly, and unforgettable travel
+            experiences on Taniti Island.
+          </p>
+        </div>
       </div>
 
-      <div class="activity-card" data-category="adventure">
-        <img src="assets/volcano.jpg"
-             alt="Volcano hike"
-             class="card-image">
-        <h3>Volcano Hike</h3>
-        <p>Guided hikes to Taniti’s active volcano.</p>
+      <div class="footer-bottom">
+        © 2026 Taniti Island Tourism | This is a fake Website Created for a UX
+        Design Project. - James Hampton
       </div>
+    </footer>
 
-      <div class="activity-card" data-category="adventure family">
-        <img src="assets/zipline.jpg"
-             alt="Rainforest zipline"
-             class="card-image">
-        <h3>Rainforest Zipline</h3>
-        <p>Soar above lush rainforest canopy.</p>
-      </div>
-
-      <div class="activity-card" data-category="culture family">
-        <img src="assets/museum.jpg"
-             alt="Museum"
-             class="card-image">
-        <h3>History Museum</h3>
-        <p>Discover Taniti’s rich island heritage.</p>
-      </div>
-
-      <div class="activity-card" data-category="adventure">
-        <img src="assets/fishing.jpg"
-             alt="Fishing tour"
-             class="card-image">
-        <h3>Fishing Tours</h3>
-        <p>Chartered fishing excursions along the coast.</p>
-      </div>
-
-      <div class="activity-card" data-category="adventure">
-        <img src="assets/helicopter.jpg"
-             alt="Helicopter ride"
-             class="card-image">
-        <h3>Helicopter Rides</h3>
-        <p>Aerial views of Taniti’s coastline and mountains.</p>
-      </div>
-
-    </main>
-
-  </div>
-
-</section>
-
-<footer>
-  © 2026 Taniti Island Tourism
-</footer>
-
-<script src="filters.js"></script>
-
-</body>
+    <script src="filters.js"></script>
+  </body>
 </html>
