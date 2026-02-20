@@ -1,0 +1,599 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f8f9;
+  color: #222;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 1rem;
+}
+
+section {
+  padding: 4rem 0;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  font-size: 2rem;
+  color: #004f5a;
+}
+
+p {
+  color: #fff;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  background: #004f5a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.logo a {
+  color: white;
+  font-weight: bold;
+  font-size: 1.3rem;
+  text-decoration: none;
+}
+
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-size: 0.95rem;
+  transition: opacity 0.2s ease;
+}
+
+.navbar nav a:hover {
+  opacity: 0.85;
+}
+
+.navbar nav a.active {
+  color: #00c2a8;
+  font-weight: 600;
+}
+
+/* =========================
+   HERO (HOME)
+========================= */
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 7rem 2rem;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* =========================
+   PAGE HERO (SUBPAGES)
+========================= */
+
+.page-hero {
+  height: 320px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.page-hero-overlay {
+  background: rgba(0,0,0,0.45);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+.page-hero-overlay h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn-primary,
+.btn-secondary {
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background: #00c2a8;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #00a891;
+}
+
+.btn-secondary {
+  background-color:rgb(77, 74, 74);
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background: #f0f0f0;
+}
+
+.center-button {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+/* =========================
+   GRID SYSTEM
+========================= */
+
+.grid-4,
+.needs-grid,
+.review-grid,
+.lodging-grid,
+.activity-grid,
+.facts-grid,
+.restaurant-list {
+  display: grid;
+  gap: 1.8rem;
+}
+
+.grid-4,
+.needs-grid,
+.review-grid,
+.lodging-grid,
+.activity-grid {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+/* =========================
+   CARDS (GLOBAL)
+========================= */
+
+.card,
+.need-card,
+.highlight-card,
+.transport-card,
+.review-card,
+.restaurant-card,
+.lodging-card,
+.activity-card,
+.fact-card {
+  background: white;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+  padding: 1.8rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover,
+.need-card:hover,
+.highlight-card:hover,
+.lodging-card:hover,
+.activity-card:hover,
+.fact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 32px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   CARD IMAGES
+========================= */
+.feature-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 38px rgba(0,0,0,0.12);
+}
+
+.feature-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.feature-content {
+  padding: 1.5rem;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-content h3 {
+  font-size: 1rem;
+  color: #004f5a;
+  text-align: center;
+}
+
+.feature-image,
+.card-image,
+.activity-card img,
+.lodging-card img,
+.restaurant-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+/* =========================
+   QUICK FACTS
+========================= */
+
+.quick-facts {
+  background: white;
+}
+
+.facts-grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.fact-icon {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+.lodging-paragraph, .affordable-p {
+  color: #000;
+}
+
+.fact-card h3 {
+  margin-bottom: 0.5rem;
+  color: #004f5a;
+}
+
+/* =========================
+   EXPLORE PAGE
+========================= */
+
+.explore-layout {
+  display: grid;
+  margin-top: 1rem;
+  grid-template-columns: 260px 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.filters {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 100px;
+}
+
+.filters h3 {
+  margin-bottom: 1rem;
+  color: #004f5a;
+}
+
+.filters label {
+  display: block;
+  margin-bottom: 0.8rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.activity-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* =========================
+   DINING
+========================= */
+
+.alert {
+  background: #fff4e5;
+  border-left: 6px solid #ff9800;
+  padding: 1.2rem 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* =========================
+   LODGING
+========================= */
+
+.price-tier {
+  font-weight: 600;
+  color: #00c2a8;
+  margin-top: 0.6rem;
+}
+
+/* =========================
+   FAQ PAGE
+========================= */
+.travel-overview {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+  margin-bottom: 3rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+.faq-section {
+  max-width: 850px;
+  margin: auto;
+}
+
+.faq-section details {
+  margin-bottom: 1.2rem;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.04);
+  transition: background 0.2s ease;
+}
+
+.faq-section details[open] {
+  background: #e6f7f4;
+}
+
+.faq-section summary {
+  font-weight: 600;
+  cursor: pointer;
+  color: #004f5a;
+  font-size: 1rem;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-section {
+  padding-top: 3rem;
+}
+
+.contact-layout {
+  display: flex;
+  gap: 3rem;
+  align-items: flex-start;
+}
+
+.contact-form {
+  flex: 1;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-form h2 {
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.9rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.contact-form textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.contact-info {
+  flex: 1;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+}
+
+.contact-info h2 {
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+/* =========================
+   FAKE MAP
+========================= */
+
+.map-section {
+  background: #f0f9f8;
+  padding: 4rem 0;
+}
+
+.map-placeholder {
+  height: 350px;
+  background: url('https://images.unsplash.com/photo-1502920917128-1aa500764b6c') center/cover no-repeat;
+  border-radius: 12px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+.map-overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(0,0,0,0.7);
+  color: white;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  .contact-layout {
+    flex-direction: column;
+  }
+
+  .map-placeholder {
+    height: 250px;
+  }
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+/* =========================
+   FOOTER
+========================= */
+
+.site-footer {
+  background: #00363f;
+  color: white;
+  padding-top: 3rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  padding-bottom: 2rem;
+}
+
+.footer-col h4 {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: #00c2a8;
+}
+
+.footer-col a {
+  display: block;
+  color: #ddd;
+  text-decoration: none;
+  margin-bottom: 0.6rem;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+
+.footer-col a:hover {
+  color: white;
+}
+
+.footer-col p {
+  font-size: 0.9rem;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 1.5rem 0;
+  background: #002a30;
+  font-size: 0.85rem;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1024px) {
+  .activity-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+
+  section {
+    padding: 3rem 1rem;
+  }
+
+  .explore-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .activity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    position: static;
+  }
+
+  .contact-layout {
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .page-hero-overlay h1 {
+    font-size: 2rem;
+  }
+}
